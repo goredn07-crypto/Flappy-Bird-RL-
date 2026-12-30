@@ -1,0 +1,21 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model checkpoints (keep folder via .gitkeep)
+checkpoints/*.pt
+
+# Cinetic / Remotion intro build outputs & deps
+intro/node_modules/
+intro/out/
+intro/public/sfx/
+intro/public/music/
+intro/.remotion/
+
+# OS / editor / env files
+.env
+.DS_Store
+Thumbs.db
